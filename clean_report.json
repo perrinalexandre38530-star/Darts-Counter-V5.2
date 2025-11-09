@@ -1,0 +1,17 @@
+{
+  "repo_root": "/mnt/data/clean_work",
+  "deleted_files": [
+    "src/lib/statsCore.ts",
+    "src/lib/matchStats.ts",
+    "src/lib/statsOnce.ts",
+    "src/lib/playerStats.ts",
+    "src/pages/StatsPage.tsx",
+    "src/pages/Stats.tsx"
+  ],
+  "missing_files": [],
+  "patched_X01_files": [
+    "/mnt/data/clean_work/src/pages/X01Play.tsx"
+  ],
+  "imports_removed": 3,
+  "statsonce_calls_removed": 1
+}
